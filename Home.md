@@ -1,1 +1,1 @@
-Wiki for Battleroid/Pile
+See [Sample Usage](Sample-Usage) for examples on how to use Pile.
