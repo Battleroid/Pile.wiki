@@ -1,5 +1,3 @@
-## Creating Piles
-
 ### Creating a Pile with explicit size
 
 Pile can be used in a variety of ways, but the most intuitive is to provide a fixed number of rows and columns. This can be easily done using the following two constructors:
