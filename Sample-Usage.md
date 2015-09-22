@@ -39,3 +39,11 @@ Say after you create a Pile object you would not only like to explicitly set a r
 After you've made these changes the Pile object's image will not be updated until the method `updateGraphics()`. This will adjust the image to the parameters you set previously. Including the rows, columns, length, images, background color, etc.
 
 `updateGraphics()` defaults to calling `updateGraphics(false, false)`. If you have a smaller number of images than the grid size you may wish to use wrapping. Wrapping will loop through the images continuously when building the stitched image.
+
+# Grabbing the graphics object
+
+If you would like to use the Pile's output image without saving you can retrieve a BufferedImage as output using `getOutput()`. Be sure to use `updateGraphics()` if you have made any changes beforehand.
+
+# Saving a Pile
+
+To save the Pile output simply use `savePile(String filename)`. Be sure to use the extension '.PNG', as the saved image will be a PNG. You can also use a `File` object to specify the location.
