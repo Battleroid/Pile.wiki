@@ -1,5 +1,3 @@
-## Retrieving output
-
 ### Retrieving BufferedImage of Pile
 
 If you would like to use the Pile's output image without saving you can retrieve a BufferedImage as output using `getOutput()`. Be sure to use `updateGraphics()` if you have made any changes beforehand.
