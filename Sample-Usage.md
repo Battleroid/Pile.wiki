@@ -40,7 +40,7 @@ After you've made these changes the Pile object's image will not be updated unti
 
 `updateGraphics()` defaults to calling `updateGraphics(false, false)`. If you have a smaller number of images than the grid size you may wish to use wrapping. Wrapping will loop through the images continuously when building the stitched image.
 
-# Grabbing the graphics object
+# Getting the output without saving
 
 If you would like to use the Pile's output image without saving you can retrieve a BufferedImage as output using `getOutput()`. Be sure to use `updateGraphics()` if you have made any changes beforehand.
 
